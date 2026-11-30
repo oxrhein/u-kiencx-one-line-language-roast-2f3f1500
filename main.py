@@ -39,7 +39,9 @@ from pathlib import Path
 # C++ handed me a segfault, a core dump, and a compiler error
 # longer than the program that caused it. Three blows in a row,
 # and the punch — the error longer than the program — lands in
-# the last few words, so the line is retyped whole.
+# the last few words, so the line is retyped whole. The language
+# is named in the first word, so the roast cannot be about any
+# other language.
 ENTRY_LINE = (
     "C++ handed me a segfault, a core dump, and a compiler "
     "error longer than the program that caused it."
